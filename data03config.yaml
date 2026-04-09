@@ -1,0 +1,13 @@
+path: C:/Final Project/ProgramProject/WildAnimalDetect/Animal3
+
+train: images/train
+val: images/val
+
+nc: 7
+names: ['GurneysPitta',
+        'HelmetedHornbill',
+        'JavanRhinoceros',
+        'MarbledCat',
+        'SarusCrane',
+        'SumatranRhinoceros',
+        'WhiteEyedRiverMartin']

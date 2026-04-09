@@ -1,0 +1,12 @@
+path: C:/Final Project/ProgramProject/WildAnimalDetect/Animal2
+
+train: images/train
+val: images/val
+
+nc: 6
+names: ['BlueWhale',
+        'BrydesWhale',
+        'Dugong',
+        'LeatherbackSeaTurtle',
+        'OmurasWhale',
+        'WhaleShark']

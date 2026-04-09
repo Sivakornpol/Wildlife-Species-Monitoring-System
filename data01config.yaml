@@ -1,0 +1,13 @@
+path: C:/Final Project/ProgramProject/WildAnimalDetect/Animal1
+
+train: images/train
+val: images/val
+
+nc: 7
+names: ['BurmeseGoral',
+        'EldsDeer',
+        'FeasMuntjac',
+        'Kouprey',
+        'MalayanTapir',
+        'SumatranSerow',
+        'WildWaterBuffalo']
